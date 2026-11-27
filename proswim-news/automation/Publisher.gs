@@ -1,7 +1,8 @@
 /**
  * ProSwim. News — auto-publisher (Google Apps Script, bound to the Content Calendar sheet).
  *
- * Every 15 min it publishes rows whose Status = "Scheduled" and whose date+time (ET) has passed:
+ * Every 15 min it publishes rows whose Status = "Approved" (owner clicked Approve, see Approval.gs)
+ * and whose date+time (ET) has passed:
  *   REEL      -> Instagram Reels (Graph API) + YouTube Shorts (YouTube Data API v3)
  *   CAROUSEL  -> Instagram carousel (Graph API)
  *   YOUTUBE LONG -> YouTube (private upload with publishAt = row time)
@@ -10,7 +11,7 @@
  *
  * RIGHTS GATE: rows whose Rights column starts with "LINK_ONLY" are published only if the
  * media file is PRO SWIM's own render (Coach Pavlo on camera / diagrams). The Media Check
- * column must be set to "OWN FOOTAGE OK" by a human before Status can be "Scheduled".
+ * column must be set to "OWN FOOTAGE OK" by a human before approval is requested.
  *
  * SETUP (one time) — see README.md:
  *  1. Extensions > Apps Script, paste this file. Services (+): add "YouTube Data API v3".
@@ -32,6 +33,7 @@ const GRAPH = 'https://graph.facebook.com/v21.0';
 function setup() {
   ScriptApp.getProjectTriggers().forEach(t => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger('publishDue').timeBased().everyMinutes(15).create();
+  ScriptApp.newTrigger('requestApprovals').timeBased().everyHours(1).create();
   ScriptApp.newTrigger('dailyDigest').timeBased().atHour(7).everyDays(1).inTimezone(TZ).create();
 }
 
@@ -55,7 +57,7 @@ function publishDue() {
     const report = [];
     for (let r = 1; r < values.length; r++) {
       const v = values[r];
-      if (v[col('status')] !== 'Scheduled') continue;
+      if (v[col('status')] !== 'Approved' || !v[col('approved_at')]) continue;  // approval gate
       const t = v[col('publish_time_et')];
       const hhmm = t instanceof Date ? Utilities.formatDate(t, TZ, 'HH:mm') : String(t).padStart(5, '0');
       const when = Utilities.parseDate(

@@ -19,7 +19,8 @@ os.makedirs(OUT, exist_ok=True)
 rows = plan.calendar()
 cols = ["id", "date", "day", "publish_time_et", "week", "theme", "format", "rubric", "title", "hook",
         "platforms", "production", "source", "rights", "hashtags", "yt_title", "caption", "status",
-        "media_file_ids", "media_check", "ig_media_id", "yt_video_id", "published_at", "last_error"]
+        "media_file_ids", "media_check", "ig_media_id", "yt_video_id", "published_at", "last_error",
+        "approval_sent_at", "approved_at"]
 with open(os.path.join(OUT, "calendar.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=cols)
     w.writeheader()
