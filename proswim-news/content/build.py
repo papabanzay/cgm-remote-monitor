@@ -32,19 +32,26 @@ for wk in (0, 1):
     md = [f"# ProSwim. News — Week {wk+1:02d}: {theme}", "",
           "Publish times are Eastern Time (Toronto). Reels: IG Reels + YouTube Shorts (same file). "
           "Carousels: Instagram (PNG slides in this folder).", ""]
-    for d in range(7):
-        r = next(x for x in rows if x["id"] == f"W{wk+1:02d}-{d+1}")
-        p = plan.P[(wk, d)]
+    week_rows = [x for x in rows if x["week"] == wk + 1 and x["format"] != "YOUTUBE LONG"]
+    for r in week_rows:
+        n = r["id"].split("-")[1]
+        p = plan.P[(wk, "F")] if n == "8" else plan.P[(wk, int(n) - 1)]
         md += [f"## {r['id']} · {r['date']} ({r['day']}) {r['publish_time_et']} ET — {r['rubric']}",
                f"**{r['title']}**", "",
                f"- Format: {r['format']} · Platforms: {r['platforms']}",
                f"- Rights: {r['rights']}",
                f"- Production: {p.get('shoot', r['production'])}",
                f"- Source: {r['source']}", ""]
+        if p.get("keyword"):
+            md += [f"- **DM keyword: {p['keyword']}** — auto-reply sends the lead-magnet program (see 08_Lead_Magnets)", ""]
         if "slides" in p:
             md.append("### Slides")
-            for i, (k, t, b) in enumerate(p["slides"], 1):
-                md.append(f"{i}. **{k}** — {t} — _{b}_")
+            for i, sl in enumerate(p["slides"], 1):
+                if isinstance(sl, dict):
+                    md.append(f"{i}. [{sl['type']}] **{sl.get('kicker','')}** — {sl.get('title','')} {sl.get('accent','')} — _{sl.get('body','')}_")
+                else:
+                    k, t, b = sl
+                    md.append(f"{i}. **{k}** — {t} — _{b}_")
             md.append("")
             jobs.append(dict(type="carousel", id=r["id"], slides=p["slides"]))
         else:

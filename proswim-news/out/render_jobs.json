@@ -11,6 +11,163 @@
   ]
  },
  {
+  "type": "carousel",
+  "id": "W01-8",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "100 BREASTSTROKE",
+    "title": "4 sets for a faster",
+    "accent": "100 breaststroke",
+    "body": "Swim the sets, then see the science. Save this for your next breaststroke day."
+   },
+   {
+    "type": "set",
+    "kicker": "SET 1 · TEMPO LADDER",
+    "title": "Change speed,",
+    "accent": "keep the timing",
+    "rows": [
+     [
+      "8 x 50",
+      "25 at 200 tempo + 25 at 100 tempo",
+      "20 S REST"
+     ]
+    ],
+    "chips": [
+     "200 TEMPO",
+     "100 TEMPO"
+    ],
+    "chips_label": "ONE 50",
+    "body": "Same timing at both speeds. Only the glide gets shorter as you go faster."
+   },
+   {
+    "type": "set",
+    "kicker": "SET 2 · KICK FIRST",
+    "title": "Finish the kick",
+    "accent": "before the pull",
+    "rows": [
+     [
+      "6 x 75",
+      "25 kick · 25 two-kicks-one-pull · 25 swim",
+      "20 S REST"
+     ]
+    ],
+    "chips": [
+     "KICK",
+     "2K-1P",
+     "SWIM"
+    ],
+    "chips_label": "ONE 75",
+    "body": "The kick has to end before the hands start again. This set builds that rhythm."
+   },
+   {
+    "type": "set",
+    "kicker": "SET 3 · BROKEN 100",
+    "title": "Swim your race",
+    "accent": "in three parts",
+    "rows": [
+     [
+      "3 ROUNDS",
+      "50 + 25 + 25 at 100 goal pace",
+      "10 S BETWEEN"
+     ],
+     [
+      "200",
+      "easy between rounds",
+      ""
+     ]
+    ],
+    "chips": [
+     "50",
+     "25",
+     "25"
+    ],
+    "chips_label": "ONE ROUND",
+    "body": "Add the three times together. That's the 100 you're training for."
+   },
+   {
+    "type": "set",
+    "kicker": "SET 4 · FAST HANDS",
+    "title": "Sprint the",
+    "accent": "last 15 metres",
+    "rows": [
+     [
+      "8 x 25",
+      "sprint from a push, head still",
+      "40 S REST"
+     ]
+    ],
+    "chips": [
+     "FAST IN-SWEEP",
+     "SHOOT FORWARD"
+    ],
+    "chips_label": "FOCUS",
+    "body": "Breaststroke races are won by hands that recover faster than they pull."
+   },
+   {
+    "type": "science",
+    "light": true,
+    "source": "CHOLLET ET AL. 2004 · INT J SPORTS MED · 16 TOP-LEVEL SWIMMERS",
+    "kicker": "THE SCIENCE BEHIND SETS 1 & 4",
+    "title": "Faster breaststroke =",
+    "accent": "shorter glide",
+    "bars": [
+     [
+      "GLIDE AT 200 PACE",
+      "LONGEST",
+      0.85
+     ],
+     [
+      "GLIDE AT 100 PACE",
+      "SHORTER",
+      0.55
+     ],
+     [
+      "GLIDE AT 50 PACE",
+      "SHORTEST",
+      0.25
+     ]
+    ],
+    "body": "From 200 pace to 50 pace: stroke rate up, propulsive phases longer, glide shorter."
+   },
+   {
+    "type": "coach",
+    "kicker": "COACH PAVLO",
+    "title": "Why these 4 sets",
+    "accent": "work together",
+    "lines": [
+     "Set 1 · timing at two speeds",
+     "Set 2 · kick before pull",
+     "Set 3 · exact race pace",
+     "Set 4 · speed of the hands"
+    ],
+    "body": "Once a week for 4 weeks. Same sets, faster times."
+   },
+   {
+    "type": "cta",
+    "kicker": "THE FULL PROGRAM",
+    "title": "Build your",
+    "accent": "fastest 100 breast",
+    "stats": [
+     [
+      "4",
+      "WEEKS"
+     ],
+     [
+      "12",
+      "PRACTICES"
+     ],
+     [
+      "100",
+      "BREAST"
+     ]
+    ],
+    "keyword": "BREAST",
+    "body": "and I'll DM you the program"
+   }
+  ]
+ },
+ {
   "type": "cover",
   "id": "W01-2",
   "rubric": "Drill of the Week",
@@ -64,17 +221,6 @@
  },
  {
   "type": "cover",
-  "id": "W01-4",
-  "rubric": "Myth vs Fact",
-  "title": "MYTH ❌ Longer glide = faster",
-  "lines": [
-   "FACT ✅ Glide must match race speed",
-   "50: short glide, high tempo",
-   "200: longer glide, same timing"
-  ]
- },
- {
-  "type": "cover",
   "id": "W01-5",
   "rubric": "PRO SWIM Life",
   "title": "Olympic Performance Skill Lab",
@@ -82,6 +228,17 @@
    "SAT DEC 5 · 2:00–4:00 PM",
    "Wayne Gretzky Sports Centre, Brantford",
    "Starts · SC turns · IM transitions"
+  ]
+ },
+ {
+  "type": "cover",
+  "id": "W01-4",
+  "rubric": "Myth vs Fact",
+  "title": "MYTH ❌ Longer glide = faster",
+  "lines": [
+   "FACT ✅ Glide must match race speed",
+   "50: short glide, high tempo",
+   "200: longer glide, same timing"
   ]
  },
  {
@@ -148,6 +305,171 @@
   ]
  },
  {
+  "type": "carousel",
+  "id": "W02-8",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "200 FREESTYLE",
+    "title": "4 sets for a faster",
+    "accent": "200 freestyle",
+    "body": "Swim the sets, then read why they work. Save this for your next middle-distance day."
+   },
+   {
+    "type": "set",
+    "kicker": "SET 1 · BROKEN 200",
+    "title": "Rehearse the race",
+    "accent": "at goal pace",
+    "rows": [
+     [
+      "3 x 200",
+      "broken 50 + 100 + 50 at 200 goal pace",
+      "10 S BETWEEN"
+     ],
+     [
+      "200",
+      "easy between rounds",
+      ""
+     ]
+    ],
+    "chips": [
+     "50",
+     "100",
+     "50"
+    ],
+    "chips_label": "ONE BROKEN 200",
+    "body": "Add the swims, ignore the rest. That number is your race plan."
+   },
+   {
+    "type": "set",
+    "kicker": "SET 2 · BACK-HALF BUILDER",
+    "title": "Make the second 50",
+    "accent": "the faster one",
+    "rows": [
+     [
+      "6 x 100",
+      "50 controlled + 50 build",
+      "20 S REST"
+     ]
+    ],
+    "chips": [
+     "CONTROL",
+     "BUILD"
+    ],
+    "chips_label": "ONE 100",
+    "body": "Trains the part of the 200 where most swimmers fade."
+   },
+   {
+    "type": "set",
+    "kicker": "SET 3 · SAME COUNT, MORE SPEED",
+    "title": "Raise the rate,",
+    "accent": "keep the length",
+    "rows": [
+     [
+      "8 x 50",
+      "hold your stroke count, each one faster",
+      "30 S REST"
+     ]
+    ],
+    "chips": [
+     "SAME COUNT",
+     "FASTER",
+     "FASTER",
+     "LIMIT"
+    ],
+    "chips_label": "THE LADDER",
+    "body": "When the count goes up, you've found your limit. Write it down."
+   },
+   {
+    "type": "set",
+    "kicker": "SET 4 · FINISH SPEED",
+    "title": "Finish fast",
+    "accent": "on tired arms",
+    "rows": [
+     [
+      "4 ROUNDS",
+      "150 at goal pace + 50 all-out",
+      "15 S INSIDE"
+     ],
+     [
+      "90 S",
+      "rest between rounds",
+      ""
+     ]
+    ],
+    "chips": [
+     "PACE",
+     "PACE",
+     "PACE",
+     "ALL-OUT"
+    ],
+    "chips_label": "ONE ROUND, BY 50",
+    "body": "The last 50 of a 200 is a race skill. Practise it tired."
+   },
+   {
+    "type": "science",
+    "light": true,
+    "source": "ROBERTSON ET AL. 2009 · J SPORTS SCI · INTERNATIONAL FINALS",
+    "kicker": "THE SCIENCE BEHIND SETS 1 & 2",
+    "title": "200 m winners swim",
+    "accent": "even pace",
+    "bars": [
+     [
+      "EVEN PACE",
+      "MOST WINNERS",
+      0.85
+     ],
+     [
+      "BIG FADE",
+      "SLOWER",
+      0.35
+     ]
+    ],
+    "body": "Lap-time analysis of international competition: 200 and 400 m winners were mainly evenly paced."
+   },
+   {
+    "type": "science",
+    "source": "STAUNTON, RUIZ-NAVARRO & BORN 2025 · FRONTIERS · 324 SWIMMERS",
+    "kicker": "THE SCIENCE BEHIND SET 3",
+    "title": "Medallists raise rate",
+    "accent": "without losing length",
+    "boxes": [
+     [
+      "STROKE RATE",
+      "HIGHER IN MEDALLISTS"
+     ],
+     [
+      "STROKE LENGTH",
+      "KEPT — NOT SACRIFICED"
+     ]
+    ],
+    "body": "2019 European Short Course Championships, 50 to 1500 m freestyle."
+   },
+   {
+    "type": "cta",
+    "kicker": "THE FULL PROGRAM",
+    "title": "Build your",
+    "accent": "fastest 200 free",
+    "stats": [
+     [
+      "4",
+      "WEEKS"
+     ],
+     [
+      "12",
+      "PRACTICES"
+     ],
+     [
+      "200",
+      "FREE"
+     ]
+    ],
+    "keyword": "PACE",
+    "body": "and I'll DM you the program"
+   }
+  ]
+ },
+ {
   "type": "cover",
   "id": "W02-2",
   "rubric": "Drill of the Week",
@@ -201,17 +523,6 @@
  },
  {
   "type": "cover",
-  "id": "W02-4",
-  "rubric": "Myth vs Fact",
-  "title": "MYTH ❌ More strokes = more speed",
-  "lines": [
-   "FACT ✅ Speed = tempo × distance per stroke",
-   "Spin faster → stroke gets shorter",
-   "Find YOUR best mix"
-  ]
- },
- {
-  "type": "cover",
   "id": "W02-5",
   "rubric": "PRO SWIM Life",
   "title": "Christmas Break Camps",
@@ -219,6 +530,17 @@
    "CAMP 01 · DEC 20–24",
    "CAMP 02 · DEC 26–30",
    "Toronto Pan Am Sports Centre"
+  ]
+ },
+ {
+  "type": "cover",
+  "id": "W02-4",
+  "rubric": "Myth vs Fact",
+  "title": "MYTH ❌ Longest stroke wins",
+  "lines": [
+   "FACT ✅ Speed = stroke rate × stroke length",
+   "Medallists raise rate",
+   "…and keep their length"
   ]
  },
  {

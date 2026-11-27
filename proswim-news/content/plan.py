@@ -38,15 +38,36 @@ TAGS = {
 }
 YT_TAGS = "swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo"
 
-RUBRICS = {
-    "Mon": ("REEL", "Pro Breakdown"),
-    "Tue": ("REEL", "Drill of the Week"),
-    "Wed": ("CAROUSEL", "Fix It"),
-    "Thu": ("REEL", "Myth vs Fact"),
-    "Fri": ("REEL", "Race IQ / PRO SWIM Life"),
-    "Sat": ("CAROUSEL", "Save This Set"),
-    "Sun": ("REEL", "Dryland & Mobility"),
-}
+# Mixed weekly grid (benchmark: @mashaswims alternates Reels and long "program"
+# carousels). Slot = (topic index | "F" flagship, day offset, time ET, format, rubric).
+# Content ids stay tied to the topic index (W01-1..W01-7) + W01-8 = flagship.
+SLOTS = [
+    (0,   0, "18:30", "REEL",     "Pro Breakdown"),
+    ("F", 1, "07:30", "CAROUSEL", "Flagship Program (sets + science + keyword DM)"),
+    (1,   2, "18:30", "REEL",     "Drill of the Week"),
+    (2,   3, "07:30", "CAROUSEL", "Fix It"),
+    (3,   4, "18:30", "REEL",     "Myth vs Fact (science-backed)"),
+    (4,   4, "12:00", "REEL",     "Race IQ / PRO SWIM Life"),
+    (5,   5, "07:30", "CAROUSEL", "Save This Set"),
+    (6,   6, "18:30", "REEL",     "Dryland & Mobility"),
+]
+RUBRICS = {"Mon": None, "Tue": None, "Wed": None, "Thu": None, "Fri": None, "Sat": None, "Sun": None}
+
+# Weekly flagship carousel: title, DM keyword. Science slides only with verified sources.
+FLAGSHIP = [
+    ("4 sets for a faster 100 breaststroke", "BREAST"),
+    ("4 sets for a faster 200 freestyle", "PACE"),
+    ("5 sets for a stronger 100 butterfly", "FLY"),
+    ("5 sets for a faster 100 backstroke", "BACK"),
+    ("The 6-week test-set program", "TEST"),
+    ("5 sets for faster turns & underwaters", "WALLS"),
+    ("5 kick sets for a faster breaststroke", "KICK"),
+    ("5 sets for a faster 200 IM", "IM"),
+    ("5 sets for a faster 50 butterfly", "SPRINT"),
+    ("6 sets for a faster 400 / 500 freestyle", "ENDURE"),
+    ("5 sets for faster starts & breakouts", "START"),
+    ("PRO SWIM best sets of the season", "PROGRAM"),
+]
 
 # ---------------------------------------------------------------------------
 # WEEK THEMES (12 weeks). Each: theme, tag key, library source, 7 topics.
@@ -65,7 +86,7 @@ WEEKS = [
         "How Popovici swims the back half of a 200 free",
         "6-Kick Switch — rotation drill",
         "How to split your 200 freestyle",
-        "Myth: more strokes = more speed",
+        "Myth: a longer stroke is always better",
         "Christmas Break Camps — Toronto Pan Am, Dec 20–24 & 26–30",
         "200 free race-pace set (save it)",
         "Thoracic rotation for a longer freestyle stroke",
@@ -264,7 +285,7 @@ P[(0, 3)] = dict(
 
 FACT ✅ The glide has to match your race speed.
 
-At race speed, every extra moment of glide means you drop below your average speed — and then you pay energy to accelerate again. That's why elite sprinters barely glide at all, while 200 swimmers glide a little longer with the SAME timing.
+At race speed, every extra moment of glide means you drop below your average speed — and then you pay energy to accelerate again. A study of 16 top-level breaststrokers (Chollet et al., Int J Sports Med 2004) showed it clearly: going from 200 pace to 50 pace, stroke rate went up and the glide got shorter. Gliding isn't a mistake — the length of the glide just has to match the race.
 
 Practice it:
 • 4 x 25 at sprint tempo (short glide)
@@ -457,32 +478,32 @@ Drop your last 200 splits in the comments and I'll tell you where the time is. �
 )
 
 P[(1, 3)] = dict(
-    hook="Myth: more strokes = more speed.",
-    on_screen=["MYTH ❌ More strokes = more speed", "FACT ✅ Speed = tempo × distance per stroke", "Spin faster → stroke gets shorter", "Find YOUR best mix"],
-    script="""0-2s  MYTH title.
-2-10s Pavlo: "Speed is tempo times distance per stroke. Spin your arms faster and your stroke usually gets shorter."
-10-18s Demo: swimmer at 3 tempos, stroke count on screen.
-18-25s "Your job is to find the tempo where you go fastest WITHOUT losing length."
-25-30s CTA: "Test it: 3 x 50 at 3 tempos. Count strokes, check time."
+    hook="Myth: a longer stroke is always better.",
+    on_screen=["MYTH ❌ Longest stroke wins", "FACT ✅ Speed = stroke rate × stroke length", "Medallists raise rate", "…and keep their length"],
+    script="""0-2s  MYTH title: "The longest stroke always wins."
+2-10s Pavlo: "Speed is stroke rate times stroke length. Long and slow isn't fast."
+10-18s Graphic: 324 swimmers, 2019 European Short Course (Staunton et al., 2025). "The medallists held a higher stroke rate WITHOUT losing stroke length."
+18-25s Demo: same swimmer 3 x 25 - same stroke count, faster each time.
+25-30s CTA: "Test it: same stroke count, faster tempo. Save it."
 """,
-    caption="""MYTH ❌ More strokes = more speed.
+    caption="""MYTH ❌ The longest stroke always wins.
 
-FACT ✅ Speed = tempo × distance per stroke.
+FACT ✅ Speed = stroke rate × stroke length.
 
-Spin your arms faster and the stroke usually gets shorter — so you work harder for the same speed. The fastest swimmers find the tempo where they go fastest WITHOUT losing length.
+A 2025 study of 324 swimmers at the European Short Course Championships (Staunton, Ruiz-Navarro & Born, Frontiers) found the medallists could hold a HIGHER stroke rate without losing stroke length. Long and slow isn't fast. Fast and short isn't fast either. You need both.
 
 Test it next practice:
-• 3 x 50 freestyle: easy tempo / medium / fast
-• count strokes, check the time
-• find your best combination 📊
+• 6 x 50 freestyle, count your strokes on the first one
+• keep the SAME count and swim each one a little faster
+• the moment the count goes up, you've found your limit 📊
 
 {sign}
 
 {follow}""",
     tags_key="free",
-    yt_title="Swimming Myth: More Strokes = More Speed? #shorts",
-    source="Coach content (OWNED)",
-    shoot="Pavlo to camera + swimmer demo 3 tempos",
+    yt_title="Swimming Myth: Is a Longer Stroke Always Better? #shorts",
+    source="Staunton, Ruiz-Navarro & Born 2025, Front Sports Act Living (PMC12541611) + coach demo (OWNED)",
+    shoot="Pavlo to camera + data graphic + swimmer demo",
 )
 
 P[(1, 4)] = dict(
@@ -575,54 +596,164 @@ Move slowly and stop if anything hurts.
 )
 
 
+# ---------------------------------------------------------------------------
+# FLAGSHIP carousels (benchmark format): cover -> one set per slide ->
+# "science behind the set" slides with real citations -> keyword-DM CTA.
+# Rich slide dicts are rendered by render.js (types: cover, set, science, coach, cta).
+# ---------------------------------------------------------------------------
+P[(0, "F")] = dict(
+    hook="4 sets for a faster 100 breaststroke",
+    keyword="BREAST",
+    slides=[
+        dict(type="cover", kicker="100 BREASTSTROKE", title="4 sets for a faster", accent="100 breaststroke",
+             body="Swim the sets, then see the science. Save this for your next breaststroke day."),
+        dict(type="set", kicker="SET 1 · TEMPO LADDER", title="Change speed,", accent="keep the timing",
+             rows=[("8 x 50", "25 at 200 tempo + 25 at 100 tempo", "20 S REST")],
+             chips=["200 TEMPO", "100 TEMPO"], chips_label="ONE 50",
+             body="Same timing at both speeds. Only the glide gets shorter as you go faster."),
+        dict(type="set", kicker="SET 2 · KICK FIRST", title="Finish the kick", accent="before the pull",
+             rows=[("6 x 75", "25 kick · 25 two-kicks-one-pull · 25 swim", "20 S REST")],
+             chips=["KICK", "2K-1P", "SWIM"], chips_label="ONE 75",
+             body="The kick has to end before the hands start again. This set builds that rhythm."),
+        dict(type="set", kicker="SET 3 · BROKEN 100", title="Swim your race", accent="in three parts",
+             rows=[("3 ROUNDS", "50 + 25 + 25 at 100 goal pace", "10 S BETWEEN"), ("200", "easy between rounds", "")],
+             chips=["50", "25", "25"], chips_label="ONE ROUND",
+             body="Add the three times together. That's the 100 you're training for."),
+        dict(type="set", kicker="SET 4 · FAST HANDS", title="Sprint the", accent="last 15 metres",
+             rows=[("8 x 25", "sprint from a push, head still", "40 S REST")],
+             chips=["FAST IN-SWEEP", "SHOOT FORWARD"], chips_label="FOCUS",
+             body="Breaststroke races are won by hands that recover faster than they pull."),
+        dict(type="science", light=True, source="CHOLLET ET AL. 2004 · INT J SPORTS MED · 16 TOP-LEVEL SWIMMERS",
+             kicker="THE SCIENCE BEHIND SETS 1 & 4", title="Faster breaststroke =", accent="shorter glide",
+             bars=[("GLIDE AT 200 PACE", "LONGEST", 0.85), ("GLIDE AT 100 PACE", "SHORTER", 0.55), ("GLIDE AT 50 PACE", "SHORTEST", 0.25)],
+             body="From 200 pace to 50 pace: stroke rate up, propulsive phases longer, glide shorter."),
+        dict(type="coach", kicker="COACH PAVLO", title="Why these 4 sets", accent="work together",
+             lines=["Set 1 · timing at two speeds", "Set 2 · kick before pull", "Set 3 · exact race pace", "Set 4 · speed of the hands"],
+             body="Once a week for 4 weeks. Same sets, faster times."),
+        dict(type="cta", kicker="THE FULL PROGRAM", title="Build your", accent="fastest 100 breast",
+             stats=[("4", "WEEKS"), ("12", "PRACTICES"), ("100", "BREAST")], keyword="BREAST",
+             body="and I'll DM you the program"),
+    ],
+    caption="""Breaststrokers — does your 100 feel smooth for 50 m and then fall apart? 👇
+
+4 sets we use at PRO SWIM to fix exactly that:
+1️⃣ Tempo ladder — same timing, two speeds
+2️⃣ Kick first — finish the kick before the pull
+3️⃣ Broken 100 — your race, in three parts
+4️⃣ Fast hands — sprint the last 15 m
+
+Then swipe for the science: a study of 16 top-level breaststrokers (Chollet et al., 2004) shows why the glide must get shorter as you go faster.
+
+💬 Comment BREAST and I'll DM you the full 4-week program.
+
+{sign}""",
+    tags_key="breast",
+    source="Chollet D, Seifert L et al. Int J Sports Med 2004 (doi 10.1055/s-2004-820943) + coach sets (OWNED)",
+)
+
+P[(1, "F")] = dict(
+    hook="4 sets for a faster 200 freestyle",
+    keyword="PACE",
+    slides=[
+        dict(type="cover", kicker="200 FREESTYLE", title="4 sets for a faster", accent="200 freestyle",
+             body="Swim the sets, then read why they work. Save this for your next middle-distance day."),
+        dict(type="set", kicker="SET 1 · BROKEN 200", title="Rehearse the race", accent="at goal pace",
+             rows=[("3 x 200", "broken 50 + 100 + 50 at 200 goal pace", "10 S BETWEEN"), ("200", "easy between rounds", "")],
+             chips=["50", "100", "50"], chips_label="ONE BROKEN 200",
+             body="Add the swims, ignore the rest. That number is your race plan."),
+        dict(type="set", kicker="SET 2 · BACK-HALF BUILDER", title="Make the second 50", accent="the faster one",
+             rows=[("6 x 100", "50 controlled + 50 build", "20 S REST")],
+             chips=["CONTROL", "BUILD"], chips_label="ONE 100",
+             body="Trains the part of the 200 where most swimmers fade."),
+        dict(type="set", kicker="SET 3 · SAME COUNT, MORE SPEED", title="Raise the rate,", accent="keep the length",
+             rows=[("8 x 50", "hold your stroke count, each one faster", "30 S REST")],
+             chips=["SAME COUNT", "FASTER", "FASTER", "LIMIT"], chips_label="THE LADDER",
+             body="When the count goes up, you've found your limit. Write it down."),
+        dict(type="set", kicker="SET 4 · FINISH SPEED", title="Finish fast", accent="on tired arms",
+             rows=[("4 ROUNDS", "150 at goal pace + 50 all-out", "15 S INSIDE"), ("90 S", "rest between rounds", "")],
+             chips=["PACE", "PACE", "PACE", "ALL-OUT"], chips_label="ONE ROUND, BY 50",
+             body="The last 50 of a 200 is a race skill. Practise it tired."),
+        dict(type="science", light=True, source="ROBERTSON ET AL. 2009 · J SPORTS SCI · INTERNATIONAL FINALS",
+             kicker="THE SCIENCE BEHIND SETS 1 & 2", title="200 m winners swim", accent="even pace",
+             bars=[("EVEN PACE", "MOST WINNERS", 0.85), ("BIG FADE", "SLOWER", 0.35)],
+             body="Lap-time analysis of international competition: 200 and 400 m winners were mainly evenly paced."),
+        dict(type="science", source="STAUNTON, RUIZ-NAVARRO & BORN 2025 · FRONTIERS · 324 SWIMMERS",
+             kicker="THE SCIENCE BEHIND SET 3", title="Medallists raise rate", accent="without losing length",
+             boxes=[("STROKE RATE", "HIGHER IN MEDALLISTS"), ("STROKE LENGTH", "KEPT — NOT SACRIFICED")],
+             body="2019 European Short Course Championships, 50 to 1500 m freestyle."),
+        dict(type="cta", kicker="THE FULL PROGRAM", title="Build your", accent="fastest 200 free",
+             stats=[("4", "WEEKS"), ("12", "PRACTICES"), ("200", "FREE")], keyword="PACE",
+             body="and I'll DM you the program"),
+    ],
+    caption="""200 freestylers — strong for 100, then the wheels come off? 👇
+
+4 sets we use at PRO SWIM:
+1️⃣ Broken 200 at goal pace
+2️⃣ Back-half builder
+3️⃣ Same stroke count, more speed
+4️⃣ Finish speed on tired arms
+
+Swipe for the science: 200 m winners swim mostly even pace (Robertson et al., 2009), and medallists raise stroke rate without losing stroke length (Staunton et al., 2025).
+
+💬 Comment PACE and I'll DM you the full 4-week program.
+
+{sign}""",
+    tags_key="free",
+    source="Robertson E. et al., J Sports Sci 2009; Staunton C., Ruiz-Navarro J.J., Born D.P., Front Sports Act Living 2025 + coach sets (OWNED)",
+)
+
+
 def render_caption(pkg):
     return pkg["caption"].format(sign=SIGN, save=CTA_SAVE, follow=CTA_FOLLOW, book=CTA_BOOK)
 
 
 def calendar():
     rows = []
-    days = list(RUBRICS)
+    days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
     for w, (theme, tkey, source, topics) in enumerate(WEEKS):
-        for d, topic in enumerate(topics):
-            date = START + dt.timedelta(days=7 * w + d)
-            fmt, rubric = RUBRICS[days[d]]
-            # Friday is promo for weeks 1,2,5,7,8,12; Race IQ otherwise
-            if d == 4:
-                rubric = "PRO SWIM Life (promo)" if w in (0, 1, 4, 6, 7, 11) else "Race IQ"
-            pkg = P.get((w, d))
-            key = (pkg or {}).get("tags_key", "dry" if d == 6 else "set" if d == 5 else tkey)
-            if d == 4 and "promo" in rubric:
-                key = "local"
-            time_et = "07:30" if fmt == "CAROUSEL" else "18:30"
-            platforms = "IG" if fmt == "CAROUSEL" else "IG Reels + YT Shorts"
-            rights = "OWNED"
-            mode = "Coach Pavlo + PRO SWIM demo"
-            if d in (0,) or (d == 4 and rubric == "Race IQ"):
-                rights, mode = "LINK_ONLY (reference)", "Coach Pavlo on camera + diagram; original credited by link, clip NOT shown"
+        for idx, off, t, fmt, rubric in SLOTS:
+            date = START + dt.timedelta(days=7 * w + off)
+            if idx == "F":
+                ftitle, kw = FLAGSHIP[w]
+                pkg = P.get((w, "F"))
+                cid, title = f"W{w+1:02d}-8", ftitle
+                key = (pkg or {}).get("tags_key", tkey)
+                rights, mode = "OWNED", "Designed carousel (sets + science slides with verified citations + keyword CTA)"
+                src = (pkg or {}).get("source", "Coach sets; science sources TO VERIFY before design")
+                extra = f"DM keyword: {kw}"
+            else:
+                pkg = P.get((w, idx))
+                cid, title = f"W{w+1:02d}-{idx+1}", topics[idx]
+                promo = idx == 4 and w in (0, 1, 4, 6, 7, 11)
+                if idx == 4:
+                    rubric = "PRO SWIM Life (promo)" if promo else "Race IQ"
+                key = (pkg or {}).get("tags_key", "local" if promo else "dry" if idx == 6 else "set" if idx == 5 else tkey)
+                rights, mode = "OWNED", "Coach Pavlo + PRO SWIM demo"
+                if idx == 0 or (idx == 4 and not promo):
+                    rights, mode = "LINK_ONLY (reference)", "Coach Pavlo on camera + diagram; original credited by link, clip NOT shown"
+                src = (pkg or {}).get("source", source)
+                extra = ""
             rows.append(dict(
-                id=f"W{w+1:02d}-{d+1}",
-                date=date.isoformat(), day=days[d], week=w + 1, theme=theme,
-                format=fmt, rubric=rubric, title=topic,
-                hook=(pkg or {}).get("hook", ""),
-                source=(pkg or {}).get("source", source),
-                rights=rights, production=mode,
-                platforms=platforms, publish_time_et=time_et,
-                hashtags=TAGS[key],
-                yt_title=(pkg or {}).get("yt_title", (topic + " #shorts #swimming") if fmt == "REEL" else ""),
+                id=cid, date=date.isoformat(), day=days[off], week=w + 1, theme=theme,
+                format=fmt, rubric=rubric, title=title,
+                hook=(pkg or {}).get("hook", extra), source=src, rights=rights, production=mode,
+                platforms="IG (add trending audio manually)" if fmt == "CAROUSEL" else "IG Reels + YT Shorts",
+                publish_time_et=t, hashtags=TAGS[key],
+                yt_title=(pkg or {}).get("yt_title", (title + " #shorts #swimming") if fmt == "REEL" else ""),
                 caption=render_caption(pkg) if pkg else "",
-                status="Ready — needs footage" if pkg and fmt == "REEL" else "Ready" if pkg else "Planned",
+                status=("Ready — needs footage" if fmt == "REEL" else "Ready") if pkg else "Planned",
             ))
-        if True:  # weekly YouTube long-form (Sunday)
-            sun = START + dt.timedelta(days=7 * w + 6)
-            lf = (P.get((w, 6)) or {}).get("yt_long")
-            rows.append(dict(
-                id=f"W{w+1:02d}-YT", date=sun.isoformat(), day="Sun", week=w + 1, theme=theme,
-                format="YOUTUBE LONG", rubric="Coach Pavlo Breakdown (8–12 min)",
-                title=lf["title"] if lf else f"{theme} — Coach Breakdown + Set",
-                hook="", source=source, rights="OWNED + LINK_ONLY references",
-                production="Coach Pavlo talking head + demo + diagrams; compile week's reels",
-                platforms="YouTube", publish_time_et="10:00", hashtags="#swimming #swimtechnique #proswim",
-                yt_title=lf["title"] if lf else "", caption=lf["outline"] if lf else "",
-                status="Outline ready" if lf else "Planned",
-            ))
+        sun = START + dt.timedelta(days=7 * w + 6)
+        lf = (P.get((w, 6)) or {}).get("yt_long")
+        rows.append(dict(
+            id=f"W{w+1:02d}-YT", date=sun.isoformat(), day="Sun", week=w + 1, theme=theme,
+            format="YOUTUBE LONG", rubric="Coach Pavlo Breakdown (8–12 min)",
+            title=lf["title"] if lf else f"{theme} — Coach Breakdown + Set",
+            hook="", source=source, rights="OWNED + LINK_ONLY references",
+            production="Coach Pavlo talking head + demo + diagrams; compile week's reels",
+            platforms="YouTube", publish_time_et="10:00", hashtags="#swimming #swimtechnique #proswim",
+            yt_title=lf["title"] if lf else "", caption=lf["outline"] if lf else "",
+            status="Outline ready" if lf else "Planned",
+        ))
+    rows.sort(key=lambda r: (r["date"], r["publish_time_et"]))
     return rows

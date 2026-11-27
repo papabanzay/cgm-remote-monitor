@@ -57,7 +57,48 @@ Follow @proswim.news for a new breakdown every day.
 - Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
 
 ---
-## W02-2 · 2026-12-08 (Tue) 18:30 ET — Drill of the Week
+## W02-8 · 2026-12-08 (Tue) 07:30 ET — Flagship Program (sets + science + keyword DM)
+**4 sets for a faster 200 freestyle**
+
+- Format: CAROUSEL · Platforms: IG (add trending audio manually)
+- Rights: OWNED
+- Production: Designed carousel (sets + science slides with verified citations + keyword CTA)
+- Source: Robertson E. et al., J Sports Sci 2009; Staunton C., Ruiz-Navarro J.J., Born D.P., Front Sports Act Living 2025 + coach sets (OWNED)
+
+- **DM keyword: PACE** — auto-reply sends the lead-magnet program (see 08_Lead_Magnets)
+
+### Slides
+1. [cover] **200 FREESTYLE** — 4 sets for a faster 200 freestyle — _Swim the sets, then read why they work. Save this for your next middle-distance day._
+2. [set] **SET 1 · BROKEN 200** — Rehearse the race at goal pace — _Add the swims, ignore the rest. That number is your race plan._
+3. [set] **SET 2 · BACK-HALF BUILDER** — Make the second 50 the faster one — _Trains the part of the 200 where most swimmers fade._
+4. [set] **SET 3 · SAME COUNT, MORE SPEED** — Raise the rate, keep the length — _When the count goes up, you've found your limit. Write it down._
+5. [set] **SET 4 · FINISH SPEED** — Finish fast on tired arms — _The last 50 of a 200 is a race skill. Practise it tired._
+6. [science] **THE SCIENCE BEHIND SETS 1 & 2** — 200 m winners swim even pace — _Lap-time analysis of international competition: 200 and 400 m winners were mainly evenly paced._
+7. [science] **THE SCIENCE BEHIND SET 3** — Medallists raise rate without losing length — _2019 European Short Course Championships, 50 to 1500 m freestyle._
+8. [cta] **THE FULL PROGRAM** — Build your fastest 200 free — _and I'll DM you the program_
+
+### Instagram caption
+```
+200 freestylers — strong for 100, then the wheels come off? 👇
+
+4 sets we use at PRO SWIM:
+1️⃣ Broken 200 at goal pace
+2️⃣ Back-half builder
+3️⃣ Same stroke count, more speed
+4️⃣ Finish speed on tired arms
+
+Swipe for the science: 200 m winners swim mostly even pace (Robertson et al., 2009), and medallists raise stroke rate without losing stroke length (Staunton et al., 2025).
+
+💬 Comment PACE and I'll DM you the full 4-week program.
+
+— Coach Pavlo
+Head Coach, PRO SWIM | proswim.club
+
+#freestyle #swimtechnique #swimtraining #competitiveswimming #proswim
+```
+
+---
+## W02-2 · 2026-12-09 (Wed) 18:30 ET — Drill of the Week
 **6-Kick Switch — rotation drill**
 
 - Format: REEL · Platforms: IG Reels + YT Shorts
@@ -111,10 +152,10 @@ Head Coach, PRO SWIM | proswim.club
 - Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
 
 ---
-## W02-3 · 2026-12-09 (Wed) 07:30 ET — Fix It
+## W02-3 · 2026-12-10 (Thu) 07:30 ET — Fix It
 **How to split your 200 freestyle**
 
-- Format: CAROUSEL · Platforms: IG
+- Format: CAROUSEL · Platforms: IG (add trending audio manually)
 - Rights: OWNED
 - Production: Coach Pavlo + PRO SWIM demo
 - Source: Coach content; reference Кроль/Distance/David Popovici
@@ -147,60 +188,7 @@ Head Coach, PRO SWIM | proswim.club
 ```
 
 ---
-## W02-4 · 2026-12-10 (Thu) 18:30 ET — Myth vs Fact
-**Myth: more strokes = more speed**
-
-- Format: REEL · Platforms: IG Reels + YT Shorts
-- Rights: OWNED
-- Production: Pavlo to camera + swimmer demo 3 tempos
-- Source: Coach content (OWNED)
-
-### Hook
-Myth: more strokes = more speed.
-
-### On-screen text
-- MYTH ❌ More strokes = more speed
-- FACT ✅ Speed = tempo × distance per stroke
-- Spin faster → stroke gets shorter
-- Find YOUR best mix
-
-### Script / shot list
-```
-0-2s  MYTH title.
-2-10s Pavlo: "Speed is tempo times distance per stroke. Spin your arms faster and your stroke usually gets shorter."
-10-18s Demo: swimmer at 3 tempos, stroke count on screen.
-18-25s "Your job is to find the tempo where you go fastest WITHOUT losing length."
-25-30s CTA: "Test it: 3 x 50 at 3 tempos. Count strokes, check time."
-```
-
-### Instagram caption
-```
-MYTH ❌ More strokes = more speed.
-
-FACT ✅ Speed = tempo × distance per stroke.
-
-Spin your arms faster and the stroke usually gets shorter — so you work harder for the same speed. The fastest swimmers find the tempo where they go fastest WITHOUT losing length.
-
-Test it next practice:
-• 3 x 50 freestyle: easy tempo / medium / fast
-• count strokes, check the time
-• find your best combination 📊
-
-— Coach Pavlo
-Head Coach, PRO SWIM | proswim.club
-
-Follow @proswim.news for a new breakdown every day.
-
-#freestyle #swimtechnique #swimtraining #competitiveswimming #proswim
-```
-
-### YouTube Shorts
-- Title: Swimming Myth: More Strokes = More Speed? #shorts
-- Description: first 2 paragraphs of the caption + "Train with PRO SWIM: https://proswim.club"
-- Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
-
----
-## W02-5 · 2026-12-11 (Fri) 18:30 ET — PRO SWIM Life (promo)
+## W02-5 · 2026-12-11 (Fri) 12:00 ET — PRO SWIM Life (promo)
 **Christmas Break Camps — Toronto Pan Am, Dec 20–24 & 26–30**
 
 - Format: REEL · Platforms: IG Reels + YT Shorts
@@ -253,10 +241,63 @@ Head Coach, PRO SWIM | proswim.club
 - Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
 
 ---
+## W02-4 · 2026-12-11 (Fri) 18:30 ET — Myth vs Fact (science-backed)
+**Myth: a longer stroke is always better**
+
+- Format: REEL · Platforms: IG Reels + YT Shorts
+- Rights: OWNED
+- Production: Pavlo to camera + data graphic + swimmer demo
+- Source: Staunton, Ruiz-Navarro & Born 2025, Front Sports Act Living (PMC12541611) + coach demo (OWNED)
+
+### Hook
+Myth: a longer stroke is always better.
+
+### On-screen text
+- MYTH ❌ Longest stroke wins
+- FACT ✅ Speed = stroke rate × stroke length
+- Medallists raise rate
+- …and keep their length
+
+### Script / shot list
+```
+0-2s  MYTH title: "The longest stroke always wins."
+2-10s Pavlo: "Speed is stroke rate times stroke length. Long and slow isn't fast."
+10-18s Graphic: 324 swimmers, 2019 European Short Course (Staunton et al., 2025). "The medallists held a higher stroke rate WITHOUT losing stroke length."
+18-25s Demo: same swimmer 3 x 25 - same stroke count, faster each time.
+25-30s CTA: "Test it: same stroke count, faster tempo. Save it."
+```
+
+### Instagram caption
+```
+MYTH ❌ The longest stroke always wins.
+
+FACT ✅ Speed = stroke rate × stroke length.
+
+A 2025 study of 324 swimmers at the European Short Course Championships (Staunton, Ruiz-Navarro & Born, Frontiers) found the medallists could hold a HIGHER stroke rate without losing stroke length. Long and slow isn't fast. Fast and short isn't fast either. You need both.
+
+Test it next practice:
+• 6 x 50 freestyle, count your strokes on the first one
+• keep the SAME count and swim each one a little faster
+• the moment the count goes up, you've found your limit 📊
+
+— Coach Pavlo
+Head Coach, PRO SWIM | proswim.club
+
+Follow @proswim.news for a new breakdown every day.
+
+#freestyle #swimtechnique #swimtraining #competitiveswimming #proswim
+```
+
+### YouTube Shorts
+- Title: Swimming Myth: Is a Longer Stroke Always Better? #shorts
+- Description: first 2 paragraphs of the caption + "Train with PRO SWIM: https://proswim.club"
+- Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
+
+---
 ## W02-6 · 2026-12-12 (Sat) 07:30 ET — Save This Set
 **200 free race-pace set (save it)**
 
-- Format: CAROUSEL · Platforms: IG
+- Format: CAROUSEL · Platforms: IG (add trending audio manually)
 - Rights: OWNED
 - Production: Coach Pavlo + PRO SWIM demo
 - Source: Coach content (OWNED)

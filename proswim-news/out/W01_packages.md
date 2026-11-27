@@ -57,7 +57,48 @@ Follow @proswim.news for a new breakdown every day.
 - Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
 
 ---
-## W01-2 · 2026-12-01 (Tue) 18:30 ET — Drill of the Week
+## W01-8 · 2026-12-01 (Tue) 07:30 ET — Flagship Program (sets + science + keyword DM)
+**4 sets for a faster 100 breaststroke**
+
+- Format: CAROUSEL · Platforms: IG (add trending audio manually)
+- Rights: OWNED
+- Production: Designed carousel (sets + science slides with verified citations + keyword CTA)
+- Source: Chollet D, Seifert L et al. Int J Sports Med 2004 (doi 10.1055/s-2004-820943) + coach sets (OWNED)
+
+- **DM keyword: BREAST** — auto-reply sends the lead-magnet program (see 08_Lead_Magnets)
+
+### Slides
+1. [cover] **100 BREASTSTROKE** — 4 sets for a faster 100 breaststroke — _Swim the sets, then see the science. Save this for your next breaststroke day._
+2. [set] **SET 1 · TEMPO LADDER** — Change speed, keep the timing — _Same timing at both speeds. Only the glide gets shorter as you go faster._
+3. [set] **SET 2 · KICK FIRST** — Finish the kick before the pull — _The kick has to end before the hands start again. This set builds that rhythm._
+4. [set] **SET 3 · BROKEN 100** — Swim your race in three parts — _Add the three times together. That's the 100 you're training for._
+5. [set] **SET 4 · FAST HANDS** — Sprint the last 15 metres — _Breaststroke races are won by hands that recover faster than they pull._
+6. [science] **THE SCIENCE BEHIND SETS 1 & 4** — Faster breaststroke = shorter glide — _From 200 pace to 50 pace: stroke rate up, propulsive phases longer, glide shorter._
+7. [coach] **COACH PAVLO** — Why these 4 sets work together — _Once a week for 4 weeks. Same sets, faster times._
+8. [cta] **THE FULL PROGRAM** — Build your fastest 100 breast — _and I'll DM you the program_
+
+### Instagram caption
+```
+Breaststrokers — does your 100 feel smooth for 50 m and then fall apart? 👇
+
+4 sets we use at PRO SWIM to fix exactly that:
+1️⃣ Tempo ladder — same timing, two speeds
+2️⃣ Kick first — finish the kick before the pull
+3️⃣ Broken 100 — your race, in three parts
+4️⃣ Fast hands — sprint the last 15 m
+
+Then swipe for the science: a study of 16 top-level breaststrokers (Chollet et al., 2004) shows why the glide must get shorter as you go faster.
+
+💬 Comment BREAST and I'll DM you the full 4-week program.
+
+— Coach Pavlo
+Head Coach, PRO SWIM | proswim.club
+
+#breaststroke #swimtechnique #swimcoach #competitiveswimming #proswim
+```
+
+---
+## W01-2 · 2026-12-02 (Wed) 18:30 ET — Drill of the Week
 **2 Kicks, 1 Pull — the timing drill**
 
 - Format: REEL · Platforms: IG Reels + YT Shorts
@@ -112,10 +153,10 @@ Head Coach, PRO SWIM | proswim.club
 - Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
 
 ---
-## W01-3 · 2026-12-02 (Wed) 07:30 ET — Fix It
+## W01-3 · 2026-12-03 (Thu) 07:30 ET — Fix It
 **5 breaststroke timing mistakes (and the fix)**
 
-- Format: CAROUSEL · Platforms: IG
+- Format: CAROUSEL · Platforms: IG (add trending audio manually)
 - Rights: OWNED
 - Production: Coach Pavlo + PRO SWIM demo
 - Source: Coach content + Брасс/Adam Peaty index
@@ -146,60 +187,7 @@ Head Coach, PRO SWIM | proswim.club
 ```
 
 ---
-## W01-4 · 2026-12-03 (Thu) 18:30 ET — Myth vs Fact
-**Myth: a longer glide always makes breaststroke faster**
-
-- Format: REEL · Platforms: IG Reels + YT Shorts
-- Rights: OWNED
-- Production: Pavlo to camera (deck), split-screen demo of 2 tempos
-- Source: Coach content (OWNED)
-
-### Hook
-Myth: a longer glide always makes breaststroke faster.
-
-### On-screen text
-- MYTH ❌ Longer glide = faster
-- FACT ✅ Glide must match race speed
-- 50: short glide, high tempo
-- 200: longer glide, same timing
-
-### Script / shot list
-```
-0-2s  Pavlo to camera, big red MYTH title: "Longer glide always makes breaststroke faster."
-2-8s  "Partly true - for slow swimming. At race speed, a long glide means you slow down below your average speed, then pay to accelerate again."
-8-15s Split-screen demo: same swimmer, 50 pace (short glide) vs 200 pace (longer glide).
-15-22s "Elite sprinters spend almost no time gliding. 200 swimmers glide a bit longer - but the timing is the same."
-22-28s CTA: "Next practice: 4 x 25 at sprint tempo, 4 x 25 at 200 tempo. Feel the difference."
-```
-
-### Instagram caption
-```
-MYTH ❌ A longer glide always makes breaststroke faster.
-
-FACT ✅ The glide has to match your race speed.
-
-At race speed, every extra moment of glide means you drop below your average speed — and then you pay energy to accelerate again. That's why elite sprinters barely glide at all, while 200 swimmers glide a little longer with the SAME timing.
-
-Practice it:
-• 4 x 25 at sprint tempo (short glide)
-• 4 x 25 at 200 tempo (longer glide)
-Count your strokes both ways. 🔁
-
-— Coach Pavlo
-Head Coach, PRO SWIM | proswim.club
-
-Follow @proswim.news for a new breakdown every day.
-
-#breaststroke #swimtechnique #swimcoach #competitiveswimming #proswim
-```
-
-### YouTube Shorts
-- Title: Breaststroke Myth: Is a Longer Glide Faster? #shorts #swimming
-- Description: first 2 paragraphs of the caption + "Train with PRO SWIM: https://proswim.club"
-- Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
-
----
-## W01-5 · 2026-12-04 (Fri) 18:30 ET — PRO SWIM Life (promo)
+## W01-5 · 2026-12-04 (Fri) 12:00 ET — PRO SWIM Life (promo)
 **Olympic Performance Skill Lab — Brantford, Dec 5**
 
 - Format: REEL · Platforms: IG Reels + YT Shorts
@@ -253,10 +241,63 @@ Head Coach, PRO SWIM | proswim.club
 - Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
 
 ---
+## W01-4 · 2026-12-04 (Fri) 18:30 ET — Myth vs Fact (science-backed)
+**Myth: a longer glide always makes breaststroke faster**
+
+- Format: REEL · Platforms: IG Reels + YT Shorts
+- Rights: OWNED
+- Production: Pavlo to camera (deck), split-screen demo of 2 tempos
+- Source: Coach content (OWNED)
+
+### Hook
+Myth: a longer glide always makes breaststroke faster.
+
+### On-screen text
+- MYTH ❌ Longer glide = faster
+- FACT ✅ Glide must match race speed
+- 50: short glide, high tempo
+- 200: longer glide, same timing
+
+### Script / shot list
+```
+0-2s  Pavlo to camera, big red MYTH title: "Longer glide always makes breaststroke faster."
+2-8s  "Partly true - for slow swimming. At race speed, a long glide means you slow down below your average speed, then pay to accelerate again."
+8-15s Split-screen demo: same swimmer, 50 pace (short glide) vs 200 pace (longer glide).
+15-22s "Elite sprinters spend almost no time gliding. 200 swimmers glide a bit longer - but the timing is the same."
+22-28s CTA: "Next practice: 4 x 25 at sprint tempo, 4 x 25 at 200 tempo. Feel the difference."
+```
+
+### Instagram caption
+```
+MYTH ❌ A longer glide always makes breaststroke faster.
+
+FACT ✅ The glide has to match your race speed.
+
+At race speed, every extra moment of glide means you drop below your average speed — and then you pay energy to accelerate again. A study of 16 top-level breaststrokers (Chollet et al., Int J Sports Med 2004) showed it clearly: going from 200 pace to 50 pace, stroke rate went up and the glide got shorter. Gliding isn't a mistake — the length of the glide just has to match the race.
+
+Practice it:
+• 4 x 25 at sprint tempo (short glide)
+• 4 x 25 at 200 tempo (longer glide)
+Count your strokes both ways. 🔁
+
+— Coach Pavlo
+Head Coach, PRO SWIM | proswim.club
+
+Follow @proswim.news for a new breakdown every day.
+
+#breaststroke #swimtechnique #swimcoach #competitiveswimming #proswim
+```
+
+### YouTube Shorts
+- Title: Breaststroke Myth: Is a Longer Glide Faster? #shorts #swimming
+- Description: first 2 paragraphs of the caption + "Train with PRO SWIM: https://proswim.club"
+- Tags: swimming, swim technique, swim coach, competitive swimming, swim drills, PRO SWIM, Coach Pavlo
+
+---
 ## W01-6 · 2026-12-05 (Sat) 07:30 ET — Save This Set
 **Breaststroke tempo set (save it)**
 
-- Format: CAROUSEL · Platforms: IG
+- Format: CAROUSEL · Platforms: IG (add trending audio manually)
 - Rights: OWNED
 - Production: Coach Pavlo + PRO SWIM demo
 - Source: Coach content (OWNED)
